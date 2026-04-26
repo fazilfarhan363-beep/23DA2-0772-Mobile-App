@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fcf8fa",
+                        "surface-container-low": "#f6f3f5",
+                        "on-secondary-fixed-variant": "#444749",
+                        "surface": "#fcf8fa",
+                        "secondary": "#5c5f61",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#191c1e",
+                        "tertiary": "#000000",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-surface-variant": "#45464d",
+                        "tertiary-container": "#161c22",
+                        "on-surface": "#1b1b1d",
+                        "secondary-container": "#e0e3e5",
+                        "inverse-on-surface": "#f3f0f2",
+                        "surface-container": "#f0edef",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "outline": "#76777d",
+                        "surface-tint": "#565e74",
+                        "on-tertiary-container": "#7e848c",
+                        "surface-dim": "#dcd9db",
+                        "on-primary-container": "#7c839b",
+                        "secondary-fixed": "#e0e3e5",
+                        "tertiary-fixed": "#dde3eb",
+                        "surface-variant": "#e4e2e4",
+                        "outline-variant": "#c6c6cd",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#303032",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#626567",
+                        "primary": "#000000",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-high": "#eae7e9",
+                        "primary-container": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#161c22",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e4",
+                        "surface-bright": "#fcf8fa",
+                        "on-background": "#1b1b1d",
+                        "inverse-primary": "#bec6e0",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "tertiary-fixed-dim": "#c1c7cf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "container_padding": "20px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "section": "48px",
+                        "xl": "32px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Manrope"],
+                        "h3": ["Epilogue"],
+                        "label-md": ["Manrope"],
+                        "h2": ["Epilogue"],
+                        "h1": ["Epilogue"],
+                        "caption": ["Manrope"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["22px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "h2": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "h1": ["36px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf8fa;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed antialiased">
+<!-- Top AppBar - As per JSON structure -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">arrow_back</span>
+</button>
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-slate-50">LUXE</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">search</span>
+</button>
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">favorite</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-container_padding max-w-2xl mx-auto">
+<!-- Progress Indicator -->
+<section class="mb-section">
+<div class="flex justify-between items-center relative">
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-surface-container-high -z-10"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center gap-2 bg-background px-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<span class="font-label-md text-caption text-primary">Shipping</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-2 bg-background px-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary border-4 border-surface-container">
+<span class="font-label-md text-caption">2</span>
+</div>
+<span class="font-label-md text-caption text-primary">Payment</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-2 bg-background px-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="font-label-md text-caption">3</span>
+</div>
+<span class="font-label-md text-caption text-on-surface-variant">Review</span>
+</div>
+</div>
+</section>
+<h1 class="font-h2 text-h2 mb-lg">Checkout</h1>
+<!-- Shipping Address Selection -->
+<section class="mb-section">
+<div class="flex justify-between items-end mb-md">
+<h2 class="font-h3 text-h3">Shipping Address</h2>
+<button class="font-label-md text-primary text-caption underline">Edit</button>
+</div>
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)] border-2 border-primary">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-md text-body-md mb-xs">Brooklyn Simmons</p>
+<p class="text-on-surface-variant text-body-md">2118 Thornridge Cir. Syracuse, Connecticut 35624</p>
+<p class="text-on-surface-variant text-body-md mt-sm">+1 (555) 012-3456</p>
+</div>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Payment Method Selection -->
+<section class="mb-section">
+<h2 class="font-h3 text-h3 mb-md">Payment Method</h2>
+<div class="space-y-md">
+<!-- Credit Card -->
+<label class="relative flex items-center justify-between p-lg bg-surface-container-lowest rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)] cursor-pointer group">
+<input checked="" class="hidden" name="payment" type="radio"/>
+<div class="flex items-center gap-md">
+<div class="w-12 h-8 bg-surface-container flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-on-surface-variant">credit_card</span>
+</div>
+<div>
+<p class="font-label-md text-body-md">Credit Card</p>
+<p class="text-on-surface-variant text-caption">**** **** **** 4582</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-primary flex items-center justify-center">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+</div>
+</label>
+<!-- PayPal -->
+<label class="relative flex items-center justify-between p-lg bg-surface-container-lowest rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)] cursor-pointer">
+<input class="hidden" name="payment" type="radio"/>
+<div class="flex items-center gap-md">
+<div class="w-12 h-8 bg-surface-container flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-on-surface-variant">account_balance_wallet</span>
+</div>
+<div>
+<p class="font-label-md text-body-md">PayPal</p>
+<p class="text-on-surface-variant text-caption">brooklyn.s@example.com</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center">
+</div>
+</label>
+</div>
+</section>
+<!-- Order Review List -->
+<section class="mb-section">
+<h2 class="font-h3 text-h3 mb-md">Order Summary</h2>
+<div class="space-y-md">
+<!-- Item 1 -->
+<div class="flex gap-md p-sm bg-surface-container-lowest rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="w-24 h-32 rounded-lg bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Fashion portrait of a woman wearing an oversized beige trench coat and minimalist sneakers in a clean studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKQA-FnBP8GRSbu_mGcVrOGoZUsVCehhyHGjL7LkahsqKcnliNTGZAi6H9PlKVCOEx8PgCNqI43y6oAZWu9eFAtCr17FqiSY2qBzUe30phq6ae1QJTjxyFywRw7XHth0QCbTod2gm8Un9zT8q03SMY0g-sojjW-Ys83K1E-nl5GL4cQAvtA2s_yUy2bjlKTKcTKCRM0MhJH0Nfl82A7-37_g4Wl6NFCnQiDTe31ps_0_bvkEPc_vDBtWAYfiCDkSKMzUYUFCnLj8h0"/>
+</div>
+<div class="flex flex-col justify-between py-xs flex-1 pr-sm">
+<div>
+<p class="font-label-md text-caption uppercase tracking-wider text-on-surface-variant">Essential</p>
+<p class="font-h3 text-body-lg">Over-sized Trench Coat</p>
+<p class="text-caption text-on-surface-variant">Size: M | Color: Beige</p>
+</div>
+<p class="font-label-md text-body-md">$249.00</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-md p-sm bg-surface-container-lowest rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="w-24 h-32 rounded-lg bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Detailed close-up of premium black leather boots with silver hardware sitting on a neutral concrete surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm_GsQvJhPHFVEeTy3YL1D0PL7CNZWURxxFjS0_Cwjy08gEaRz_3LlOtePNoXtzdj8nkAUbY20ZsxsGx9WkgLuNMHKmKQ1b_h7te6ZjSI_GZMP1WxYqYiND4as_b1mGQbHaSXq7hS4haYAzZnj9cmfU7nlGj8SJb8v-cEIbb3AhxtsgNm6518cU6-3Fm8avEtA_DQuD1QIK-cPFEWrVJCOPdx2cvX8AB7IpWX5zqritAxwL6X7zfmmjU19Xdc_qg0ONaJBxOb3eVtM"/>
+</div>
+<div class="flex flex-col justify-between py-xs flex-1 pr-sm">
+<div>
+<p class="font-label-md text-caption uppercase tracking-wider text-on-surface-variant">Studio</p>
+<p class="font-h3 text-body-lg">Leather Chelsea Boots</p>
+<p class="text-caption text-on-surface-variant">Size: 38 | Color: Black</p>
+</div>
+<p class="font-label-md text-body-md">$185.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Cost Breakdown -->
+<section class="p-lg bg-surface-container rounded-3xl space-y-sm mb-lg">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="font-label-md">$434.00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Shipping</span>
+<span class="font-label-md text-on-primary-container">Free</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Tax</span>
+<span class="font-label-md">$34.72</span>
+</div>
+<div class="h-px bg-outline-variant my-md"></div>
+<div class="flex justify-between items-center">
+<span class="font-h3 text-h3">Total</span>
+<span class="font-h2 text-h2">$468.72</span>
+</div>
+</section>
+</main>
+<!-- Bottom Action Bar - Glassmorphism -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-2xl px-6 pb-8 pt-4 shadow-[0_-10px_40px_rgba(0,0,0,0.05)] rounded-t-[32px]">
+<div class="max-w-2xl mx-auto flex flex-col gap-4">
+<div class="flex items-center gap-2 text-on-surface-variant justify-center mb-xs">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="text-caption uppercase tracking-widest font-medium">Secure Encrypted Transaction</span>
+</div>
+<button class="w-full h-14 bg-primary text-on-primary rounded-[24px] font-label-md text-body-md uppercase tracking-widest flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all">
+                Place Order
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</footer>
+</body></html>

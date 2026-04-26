@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order History - LUXE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fcf8fa",
+                        "surface-container-low": "#f6f3f5",
+                        "on-secondary-fixed-variant": "#444749",
+                        "surface": "#fcf8fa",
+                        "secondary": "#5c5f61",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#191c1e",
+                        "tertiary": "#000000",
+                        "on-primary-fixed": "#131b2e",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-surface-variant": "#45464d",
+                        "tertiary-container": "#161c22",
+                        "on-surface": "#1b1b1d",
+                        "secondary-container": "#e0e3e5",
+                        "inverse-on-surface": "#f3f0f2",
+                        "surface-container": "#f0edef",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "outline": "#76777d",
+                        "surface-tint": "#565e74",
+                        "on-tertiary-container": "#7e848c",
+                        "surface-dim": "#dcd9db",
+                        "on-primary-container": "#7c839b",
+                        "secondary-fixed": "#e0e3e5",
+                        "tertiary-fixed": "#dde3eb",
+                        "surface-variant": "#e4e2e4",
+                        "outline-variant": "#c6c6cd",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#303032",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#626567",
+                        "primary": "#000000",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-high": "#eae7e9",
+                        "primary-container": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#161c22",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e4",
+                        "surface-bright": "#fcf8fa",
+                        "on-background": "#1b1b1d",
+                        "inverse-primary": "#bec6e0",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "tertiary-fixed-dim": "#c1c7cf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "container_padding": "20px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "section": "48px",
+                        "xl": "32px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Manrope"],
+                        "h3": ["Epilogue"],
+                        "label-md": ["Manrope"],
+                        "h2": ["Epilogue"],
+                        "h1": ["Epilogue"],
+                        "caption": ["Manrope"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["22px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "h2": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "h1": ["36px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50 hover:opacity-70 transition-opacity cursor-pointer">menu</span>
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-slate-50">LUXE</span>
+</div>
+<div class="flex items-center gap-5">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50 hover:opacity-70 transition-opacity cursor-pointer">search</span>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50 hover:opacity-70 transition-opacity cursor-pointer">favorite</span>
+</div>
+</header>
+<!-- Content Canvas -->
+<main class="pt-24 px-container_padding max-w-2xl mx-auto">
+<!-- Screen Header -->
+<div class="mb-section">
+<h1 class="font-h1 text-h1 text-primary mb-sm">Order History</h1>
+<p class="font-body-md text-body-md text-secondary">Review and track your curated luxury purchases.</p>
+</div>
+<!-- Filter Chips (Horizontal Scroll) -->
+<div class="flex gap-sm overflow-x-auto pb-md no-scrollbar mb-lg">
+<button class="bg-primary text-on-primary px-lg py-sm rounded-full font-label-md text-label-md whitespace-nowrap">All Orders</button>
+<button class="bg-surface-container text-on-surface px-lg py-sm rounded-full font-label-md text-label-md whitespace-nowrap">In Transit</button>
+<button class="bg-surface-container text-on-surface px-lg py-sm rounded-full font-label-md text-label-md whitespace-nowrap">Delivered</button>
+<button class="bg-surface-container text-on-surface px-lg py-sm rounded-full font-label-md text-label-md whitespace-nowrap">Cancelled</button>
+</div>
+<!-- Orders List (Asymmetric/Premium Card Design) -->
+<div class="space-y-lg">
+<!-- Order Card 1: In Transit -->
+<div class="bg-surface-container-lowest rounded-[24px] overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] group active:scale-[0.98] transition-transform duration-150">
+<div class="p-lg flex flex-col gap-md">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-caption text-caption text-on-secondary-container bg-secondary-container px-sm py-1 rounded-full uppercase tracking-widest mb-sm inline-block">In Transit</span>
+<h3 class="font-h3 text-h3 text-primary">#LX-99281</h3>
+<p class="font-caption text-caption text-outline">Expected: Oct 24, 2023</p>
+</div>
+<div class="text-right">
+<p class="font-h3 text-h3 text-primary">$1,240.00</p>
+<p class="font-caption text-caption text-outline">3 Items</p>
+</div>
+</div>
+<!-- Item Preview Grid -->
+<div class="flex gap-sm overflow-hidden">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high overflow-hidden flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="close-up of a high-end minimalist leather sneaker in white and cream against a soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkN0sQ4vuizXE7bpapdjdYFdajzCgNy4G6FcHnRe7EVCEnn4SymCaTufA_wxgu-ZMGXbziayVKPEZEZoNN0KEgJW2XMXW-3oor-KuIGUJK5i2-NMWfU3jwBtvbVqu8ZjbxfV83hZ2VOUZS65JSspJLHB9cM4ApEinENZJ990hI9b-oNuua_TuWkhA52d5M4ln_Ps6KKJcDrqFuFvXTXUPoy3B-WQzt2hmkKxKOpzshsla4TEas94lTxqPPoWXyqzqJli8hIx2i3vF0"/>
+</div>
+<div class="w-16 h-16 rounded-xl bg-surface-container-high overflow-hidden flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="elegant minimalist luxury watch with a white face and gold trim on a soft velvet surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzjji4Zq4ra1YConIWdqgacDmv9NZiYgdvXtwXgXRDS0PylqVDP5e84TvI7X_t6y5qz3_fQO5fZ97raL3Camn5-cNbOT-7l5drCmP3heRczNnDSiQsDaYwL_S7aV1LhaZ0ny873EPbKsR35I7IhAmjUTRdbgR7N8eDU6jfEHTXtCufGpuS8kW7Ns-TO0vUDbasyk9QJ_Y7Xcgxc8uLVkFldTTqmIxdYK1Su4_Dtjyq3HWhVL8bNT9wCsg4GP997MSC9w5c-YMeIDHL"/>
+</div>
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center flex-shrink-0">
+<span class="font-label-md text-label-md text-secondary">+1</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-sm border-t border-surface-variant">
+<span class="flex items-center gap-xs text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+                            Departed Sorting Center
+                        </span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Order Card 2: Delivered -->
+<div class="bg-surface-container-lowest rounded-[24px] overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] group active:scale-[0.98] transition-transform duration-150">
+<div class="p-lg flex flex-col gap-md">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-caption text-caption text-on-tertiary-container bg-tertiary-fixed px-sm py-1 rounded-full uppercase tracking-widest mb-sm inline-block">Delivered</span>
+<h3 class="font-h3 text-h3 text-primary">#LX-99150</h3>
+<p class="font-caption text-caption text-outline">Oct 18, 2023</p>
+</div>
+<div class="text-right">
+<p class="font-h3 text-h3 text-primary">$450.00</p>
+<p class="font-caption text-caption text-outline">1 Item</p>
+</div>
+</div>
+<div class="flex gap-sm items-center">
+<div class="w-20 h-20 rounded-xl bg-surface-container-high overflow-hidden flex-shrink-0">
+<img alt="" class="w-full h-full object-cover" data-alt="professional photography of studio quality headphones in sleek matte black finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqlQ79PONvbvQht79VboW4hM3HeorRWV0ImzrlV8sHwS12vfe8AfFm6XD4-RVv7BuNMeCBu5PE7AwXsHICNdY5d8P9F3Vqh533xIx2Tqc_W3cy9MuIw7h9r7De1cA77OojPc2R8TSP6ApIXKZyJTRUgMG8U7riDsXccLbxrnxn71d9r7iPLHFxAGq6EpLQsjzypsV9bKF4SImvOe3FFS6LyMUeMJ8sI0SO27Cf2DkmdS5rauVCoaXL01caoI8RxVo_9AY_T1Cl3HcM"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-primary">Pro Audio Studio Series</p>
+<p class="font-caption text-caption text-outline">Space Grey</p>
+</div>
+</div>
+<div class="flex justify-between items-center pt-sm border-t border-surface-variant">
+<button class="text-primary font-label-md text-label-md hover:underline decoration-1 underline-offset-4">Reorder</button>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Order Card 3: Delivered -->
+<div class="bg-surface-container-lowest rounded-[24px] overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] group active:scale-[0.98] transition-transform duration-150">
+<div class="p-lg flex flex-col gap-md">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-caption text-caption text-on-tertiary-container bg-tertiary-fixed px-sm py-1 rounded-full uppercase tracking-widest mb-sm inline-block">Delivered</span>
+<h3 class="font-h3 text-h3 text-primary">#LX-98821</h3>
+<p class="font-caption text-caption text-outline">Sept 22, 2023</p>
+</div>
+<div class="text-right">
+<p class="font-h3 text-h3 text-primary">$2,890.00</p>
+<p class="font-caption text-caption text-outline">5 Items</p>
+</div>
+</div>
+<div class="flex -space-x-4 overflow-hidden py-sm">
+<div class="w-12 h-12 rounded-full border-2 border-surface-container-lowest bg-surface-container-high overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="sleek modern running shoe on a minimalist white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRVTQqfLZnWdGgrtayMabGXr8UllfUjohYhuds830dQxcncftzF97xIkdx-F8pwTbEYxFl_UQwpbRTGENmejR-5BeBAfTf3mDS6V6AwDuY66d24bBYcgJkFE16oqECoO3RxR8s1uxfYCJljq6ZsItKIov-V0Eaxjiuy2bGhwRDiCmaSzcVQTQG2azUxcHp-tMt3XFRX-xR8LCYa-P1LZG-tLOO-Wev2G7VdEH_bvuEIRW7DDdJvyZz-n-hsa56GAm1TR18NUHBJOEX"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-surface-container-lowest bg-surface-container-high overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="vibrant red athletic shoe with high-end texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0OnVcROLC2YVjwBzMzI5RtZh59J8LgfA4aWK_BfxQWaDwn1vGpbJJiT1u2nwfRHLbIS-6fkB4DozhVwHzuDNBDC_6cjQHoYDDSolsPdc3a35q14_Jn9FRHUgY55GVMzQy-_sIAXrscmrT61zCtyMWuHyZo-c7DvVv9hkzgZZmv1brfqNjjgc3QUgJoWLnQZ3RTQf6lnfxnNFXPQL37Z6GiCD2DHmCzGQvw1DtSWr_JjG9HY_m5L8EgcLJyNJcAQ2olReQ9_h7xVrA"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-surface-container-lowest bg-surface-container-high overflow-hidden">
+<img alt="" class="w-full h-full object-cover" data-alt="modern fashion sneaker with pastel color accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMVF62khR9dWhH9M-5n8V_grARNCGaSWFh_Uz-C4_k6teWqDwW8-vPC3Nnp8e7Bwq5NPpnbtL2kKt2cAp5m4yYKLkpUI4Ga5W9sA3E4k8s7vMsCJ3RqeQ0ZpN-b151s-zG0icevnhZ5CGaw-VccpSarWG0tM7UK-F0uuPS-9PCb1uOJTdN_eYnKycQ4ZDElaF9iYK1pSJ32J06HHpdi8KbR8QUk6aPbMiCXNiN5C3f7HQTBPN8X2SzNNaeMPo0HstTJnEalrofEq9z"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-surface-container-lowest bg-surface-container-high flex items-center justify-center text-caption font-label-md text-secondary">
+                            +2
+                        </div>
+</div>
+<div class="flex justify-between items-center pt-sm border-t border-surface-variant">
+<button class="text-primary font-label-md text-label-md hover:underline decoration-1 underline-offset-4">Download Invoice</button>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Help Section (Bento Inspired) -->
+<div class="mt-section grid grid-cols-2 gap-md">
+<div class="col-span-2 bg-primary-container text-on-primary-fixed p-lg rounded-[24px] flex justify-between items-center">
+<div>
+<h4 class="font-h3 text-h3 text-white">Need help?</h4>
+<p class="font-body-md text-body-md text-primary-fixed-dim">Our concierge is here for you.</p>
+</div>
+<button class="bg-white text-primary px-lg py-sm rounded-full font-label-md">Contact</button>
+</div>
+<div class="bg-surface-container p-lg rounded-[24px]">
+<span class="material-symbols-outlined text-primary mb-sm">refresh</span>
+<p class="font-label-md text-label-md text-primary">Easy Returns</p>
+<p class="font-caption text-caption text-secondary">30-day policy</p>
+</div>
+<div class="bg-surface-container p-lg rounded-[24px]">
+<span class="material-symbols-outlined text-primary mb-sm">verified_user</span>
+<p class="font-label-md text-label-md text-primary">Warranty</p>
+<p class="font-caption text-caption text-secondary">Premium care</p>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-white/70 dark:bg-slate-900/70 backdrop-blur-2xl border-t border-slate-100/50 dark:border-slate-800/50 shadow-[0_-10px_40px_rgba(0,0,0,0.05)] rounded-t-[32px]">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 tap-highlight-none transition-all duration-300 ease-out cursor-pointer">home</span>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 tap-highlight-none transition-all duration-300 ease-out cursor-pointer">search</span>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 tap-highlight-none transition-all duration-300 ease-out cursor-pointer">shopping_bag</span>
+<!-- Person is active for order history/profile context -->
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50 scale-110 transition-transform tap-highlight-none duration-300 ease-out cursor-pointer" style="font-variation-settings: 'FILL' 1;">person</span>
+</nav>
+</body></html>

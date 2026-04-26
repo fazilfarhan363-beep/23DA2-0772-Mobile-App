@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fcf8fa",
+                        "surface-container-low": "#f6f3f5",
+                        "on-secondary-fixed-variant": "#444749",
+                        "surface": "#fcf8fa",
+                        "secondary": "#5c5f61",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#191c1e",
+                        "tertiary": "#000000",
+                        "on-primary-fixed": "#131b2e",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-surface-variant": "#45464d",
+                        "tertiary-container": "#161c22",
+                        "on-surface": "#1b1b1d",
+                        "secondary-container": "#e0e3e5",
+                        "inverse-on-surface": "#f3f0f2",
+                        "surface-container": "#f0edef",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "outline": "#76777d",
+                        "surface-tint": "#565e74",
+                        "on-tertiary-container": "#7e848c",
+                        "surface-dim": "#dcd9db",
+                        "on-primary-container": "#7c839b",
+                        "secondary-fixed": "#e0e3e5",
+                        "tertiary-fixed": "#dde3eb",
+                        "surface-variant": "#e4e2e4",
+                        "outline-variant": "#c6c6cd",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#303032",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#626567",
+                        "primary": "#000000",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-high": "#eae7e9",
+                        "primary-container": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#161c22",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e4e2e4",
+                        "surface-bright": "#fcf8fa",
+                        "on-background": "#1b1b1d",
+                        "inverse-primary": "#bec6e0",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "tertiary-fixed-dim": "#c1c7cf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "container_padding": "20px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "section": "48px",
+                        "xl": "32px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Manrope"],
+                        "h3": ["Epilogue"],
+                        "label-md": ["Manrope"],
+                        "h2": ["Epilogue"],
+                        "h1": ["Epilogue"],
+                        "caption": ["Manrope"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["22px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "h2": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "h1": ["36px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- Top Navigation Bar (Shared Component Logic) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-white/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-slate-900">arrow_back</span>
+</button>
+<span class="text-2xl font-black tracking-tighter text-slate-900">LUXE</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-slate-900">favorite</span>
+</button>
+</header>
+<main class="pb-32">
+<!-- Hero Image Gallery (Swipeable Area) -->
+<section class="relative w-full h-[530px] md:h-[663px] overflow-hidden">
+<div class="flex h-full overflow-x-auto snap-x snap-mandatory no-scrollbar">
+<div class="flex-none w-full h-full snap-center">
+<img class="w-full h-full object-cover" data-alt="Stunning full-length shot of a high-end beige double-breasted trench coat on a minimalist model against a soft gray editorial background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT4aCmLni8iT8ymbJUaSukcwsEvOlkwZQj_6xLCHRGagQPgMCcRe52ObPqxQi25bJL41ox8x0-nEtNo7EKaToUG0BstSHpiFW0b-Jhm0bwZNh_bGOJefNHAnmGA_q5anTTBByajDeOEyqU8SMlblCoTL_-t3zGA_Fw4D54h_zm7A___LVwmqjy1XvkqWGewCXOVBsaiJkkHWeaFZcKoerJd3ItCsVNDbJ-w4xpiGX8Wex0Spiojyj2xMkPtgsDQPkmIZDqI_Ov7VxE"/>
+</div>
+<div class="flex-none w-full h-full snap-center">
+<img class="w-full h-full object-cover" data-alt="Close-up detail shot of luxury coat buttons and high-quality gabardine fabric texture with soft natural side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFC_SKaD-JBvVjWEiBRglGS6W3Gncsvi3yNj6-78EnBTfMgy0SfEjYhkrKpgyq18FTQixwmjc9CE1C4P7Bzbioq95eMWmqfDXokzgJDF72UKMOfULAoApyZk0Bqxye8VaYlnnwxRv1WqwwcfSO2NJtq5rsBdUnNPkWdz7rBpzKTPX2RZ5okCucS6qua3PMsagSlrebfs3zLjNDHelJbYalHTJXOVErEsSl41IC6x9aDeW6Jig9u0DvhsN3M7Lt6oWzSzVFQ9youxCZ"/>
+</div>
+<div class="flex-none w-full h-full snap-center">
+<img class="w-full h-full object-cover" data-alt="Lifestyle shot of a stylish woman walking through a modern urban district wearing a classic luxury trench coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo35xWYGW5pzZTtVrO_lWHPC-6qjTjzH8e6sAnssoH73DseEVzt8Bvch-UbXjGM6aIZU0PjEPu_FoqZ4MyEcRvun5l5jkYmEo_rV4R0GV7uIKslw-N2gxy1AjquDTZB02lEycVatbddGZszeUXfC8vbys6KdFPKBfkG-reN0tV1g4cQydO0PUhNAPKTT_QOGKiiBAYfk7MtV7ohBCGf7QzChw1DdTe8Zus9vwN3h9DTZqyPDad5OWm-rIzOgyHT7jOBYhB8mAueU1R"/>
+</div>
+</div>
+<!-- Gallery Indicators -->
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2">
+<span class="w-2 h-2 rounded-full bg-on-primary"></span>
+<span class="w-2 h-2 rounded-full bg-on-primary/40"></span>
+<span class="w-2 h-2 rounded-full bg-on-primary/40"></span>
+</div>
+</section>
+<!-- Product Content -->
+<article class="px-container_padding mt-lg space-y-lg">
+<!-- Header Info -->
+<div class="space-y-sm">
+<div class="flex justify-between items-baseline">
+<h1 class="font-h1 text-h1 text-on-surface">Classic Trench Coat</h1>
+<span class="font-h3 text-h3 text-on-surface-variant">$299.00</span>
+</div>
+<p class="font-label-md text-label-md text-outline uppercase tracking-widest">Heritage Collection</p>
+</div>
+<!-- Color Selector -->
+<div class="space-y-md">
+<p class="font-label-md text-label-md text-on-surface uppercase">Color: <span class="text-outline">Desert Sand</span></p>
+<div class="flex gap-md">
+<button class="w-10 h-10 rounded-full border-2 border-on-surface p-0.5">
+<div class="w-full h-full rounded-full bg-[#D2B48C]"></div>
+</button>
+<button class="w-10 h-10 rounded-full border-2 border-transparent p-0.5">
+<div class="w-full h-full rounded-full bg-[#1C1C1C]"></div>
+</button>
+<button class="w-10 h-10 rounded-full border-2 border-transparent p-0.5">
+<div class="w-full h-full rounded-full bg-[#2F4F4F]"></div>
+</button>
+</div>
+</div>
+<!-- Size Selector -->
+<div class="space-y-md">
+<div class="flex justify-between items-center">
+<p class="font-label-md text-label-md text-on-surface uppercase">Select Size</p>
+<button class="font-caption text-caption text-outline underline uppercase tracking-wider">Size Guide</button>
+</div>
+<div class="grid grid-cols-4 gap-sm">
+<button class="h-14 flex items-center justify-center border border-outline-variant rounded-lg font-label-md text-label-md hover:border-on-surface active:bg-on-surface active:text-on-primary transition-all">S</button>
+<button class="h-14 flex items-center justify-center border-2 border-on-surface rounded-lg font-label-md text-label-md bg-white">M</button>
+<button class="h-14 flex items-center justify-center border border-outline-variant rounded-lg font-label-md text-label-md hover:border-on-surface transition-all">L</button>
+<button class="h-14 flex items-center justify-center border border-outline-variant rounded-lg font-label-md text-label-md hover:border-on-surface transition-all">XL</button>
+</div>
+</div>
+<!-- Expandable Sections -->
+<div class="divide-y divide-outline-variant/30 pt-md">
+<details class="group py-md" open="">
+<summary class="flex justify-between items-center list-none cursor-pointer">
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Description</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-md font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        A timeless essential reimagined for the modern wardrobe. This double-breasted trench coat is crafted from premium, water-repellent cotton gabardine. Featuring a signature storm shield, epaulettes, and a belted waist for a tailored silhouette.
+                    </div>
+</details>
+<details class="group py-md">
+<summary class="flex justify-between items-center list-none cursor-pointer">
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Composition &amp; Care</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-md font-body-md text-body-md text-on-surface-variant">
+                        Outer: 100% Cotton. Lining: 100% Viscose. Dry clean only. Made in Italy.
+                    </div>
+</details>
+<details class="group py-md">
+<summary class="flex justify-between items-center list-none cursor-pointer">
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Shipping &amp; Returns</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-md font-body-md text-body-md text-on-surface-variant">
+                        Complimentary standard shipping on all orders. Returns accepted within 14 days of delivery.
+                    </div>
+</details>
+</div>
+</article>
+<!-- Recommended Bento Section -->
+<section class="px-container_padding mt-section space-y-lg">
+<h2 class="font-h2 text-h2 text-on-surface">Complete the Look</h2>
+<div class="grid grid-cols-2 gap-md">
+<div class="space-y-sm">
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover" data-alt="Elegant leather chelsea boots in dark espresso brown on a clean studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-kQQ106fmoSAue1zc1inv03H7Ddk17fihJZdua1gsGgFV5e7t5_apzqe1ANoEeUwQXFcCJzXIW37S1gSr-CPFdzkxa7FVC3MCxDjvtz_s-wtLjEaU3olKlVM2Z0BtUPHFSia0Qj54-rDrqcrM64tQaB_iR_mMhbpHYR6nLhblIfRoyPKKY29qQjL02kCo2oGZEJX8x3BaFDRl7WsRe3XJH6E09RezTfS4gea0s_mrlv3jkRCN_2yQuiJNGfaOJNWbS30lLBnqQ_V1"/>
+</div>
+<div>
+<p class="font-label-md text-label-md">Leather Boots</p>
+<p class="font-caption text-caption text-outline">$185.00</p>
+</div>
+</div>
+<div class="space-y-sm">
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover" data-alt="Minimalist structured black leather handbag with gold hardware detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYA0_nhTlU6FQH72sj0RX2CcuW32leDL3nGt-FxAcCSfba7kyeZ9S8fU6twCyr9Cw6hUlA8Hlo_DBSnYCi3wUWELG4OuKzalf8FKf8EBgx6qFB5hheWEOixFpxYT-7EGbGnJnsl-J3Qu3kyHig6KLrMXvprgxo3dfMgDGxSiHmPt3W3Gtfglm91cgdXRMmIVDeTuB1PMbwgHG4_I4kiQ6ucr0gc6nRTPgvdK7PbhJlKrsyGz6eYCGAFI4cxZ6g5wb9ioUJJ6NeJNEN"/>
+</div>
+<div>
+<p class="font-label-md text-label-md">Structured Bag</p>
+<p class="font-caption text-caption text-outline">$420.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Bar -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-white/70 backdrop-blur-2xl px-6 pb-8 pt-4 shadow-[0_-10px_40px_rgba(0,0,0,0.05)] flex items-center gap-md">
+<button class="w-16 h-14 flex items-center justify-center rounded-2xl border border-outline-variant text-on-surface-variant hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="flex-1 h-14 bg-tertiary text-on-tertiary rounded-[24px] font-label-md text-label-md uppercase tracking-widest shadow-xl active:scale-95 transition-transform flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-[20px]" data-weight="fill">shopping_bag</span>
+            Add to Cart
+        </button>
+</footer>
+</body></html>

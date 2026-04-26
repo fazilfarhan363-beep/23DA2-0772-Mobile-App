@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#fcf8fa",
+                    "surface-container-low": "#f6f3f5",
+                    "on-secondary-fixed-variant": "#444749",
+                    "surface": "#fcf8fa",
+                    "secondary": "#5c5f61",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#191c1e",
+                    "tertiary": "#000000",
+                    "on-primary-fixed": "#131b2e",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-surface-variant": "#45464d",
+                    "tertiary-container": "#161c22",
+                    "on-surface": "#1b1b1d",
+                    "secondary-container": "#e0e3e5",
+                    "inverse-on-surface": "#f3f0f2",
+                    "surface-container": "#f0edef",
+                    "on-tertiary-fixed-variant": "#41474e",
+                    "outline": "#76777d",
+                    "surface-tint": "#565e74",
+                    "on-tertiary-container": "#7e848c",
+                    "surface-dim": "#dcd9db",
+                    "on-primary-container": "#7c839b",
+                    "secondary-fixed": "#e0e3e5",
+                    "tertiary-fixed": "#dde3eb",
+                    "surface-variant": "#e4e2e4",
+                    "outline-variant": "#c6c6cd",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#303032",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#626567",
+                    "primary": "#000000",
+                    "primary-fixed": "#dae2fd",
+                    "surface-container-high": "#eae7e9",
+                    "primary-container": "#131b2e",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#161c22",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e2e4",
+                    "surface-bright": "#fcf8fa",
+                    "on-background": "#1b1b1d",
+                    "inverse-primary": "#bec6e0",
+                    "secondary-fixed-dim": "#c4c7c9",
+                    "tertiary-fixed-dim": "#c1c7cf"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "container_padding": "20px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "section": "48px",
+                    "xl": "32px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Manrope"],
+                    "h3": ["Epilogue"],
+                    "label-md": ["Manrope"],
+                    "h2": ["Epilogue"],
+                    "h1": ["Epilogue"],
+                    "caption": ["Manrope"],
+                    "body-md": ["Manrope"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["22px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "h2": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "h1": ["36px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- Top AppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-4">
+<button class="text-slate-900 dark:text-slate-50 hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-slate-50">LUXE</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50 cursor-pointer hover:opacity-70 transition-opacity" data-icon="favorite">favorite</span>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50 cursor-pointer hover:opacity-70 transition-opacity" data-icon="search">search</span>
+</div>
+</header>
+<main class="pt-20 pb-32 px-container_padding max-w-screen-xl mx-auto">
+<!-- Search & Filter Bar -->
+<section class="mb-lg space-y-md">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary/10 font-body-md text-on-surface" placeholder="Search curated collection..." type="text"/>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex gap-sm overflow-x-auto hide-scrollbar py-1">
+<button class="px-md py-sm bg-primary text-on-primary rounded-full font-label-md text-label-md whitespace-nowrap">All Items</button>
+<button class="px-md py-sm bg-surface-container-highest text-on-surface-variant rounded-full font-label-md text-label-md whitespace-nowrap">New In</button>
+<button class="px-md py-sm bg-surface-container-highest text-on-surface-variant rounded-full font-label-md text-label-md whitespace-nowrap">Dresses</button>
+<button class="px-md py-sm bg-surface-container-highest text-on-surface-variant rounded-full font-label-md text-label-md whitespace-nowrap">Accessories</button>
+</div>
+<button class="flex items-center gap-xs text-on-surface hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-[20px]" data-icon="tune">tune</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Filters</span>
+</button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-md md:gap-lg">
+<!-- Card 1 -->
+<div class="group flex flex-col space-y-sm">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="high-fashion editorial shot of a woman in a minimalist yellow dress against a clean studio background, professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu7UA3vndRX_k_Igi_EZ7nHCwaT2MYVZE52bnzwE8FwR7iOUr8x1_7WxNX-Pfd6UAy6T6UNNw7hTvE_5WQw1AQJLGJ35UxuCJXZI9oaAw-9HJJgB0abEJTei-satuebcY15Ic4EB4Pgjw9kqOhWwSJip2v90w5K3823kVD5NmHcmMYCkwsJdwwexO0F_QQqaubwJsbUXFSiMRuZFg90RjDJnZDV9N_YYAsHrlLiTZCoGtb1T1JUTo2W7xFwrWKsJ2AhK2TAjHQaQIB"/>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/70 backdrop-blur-md rounded-full text-slate-900 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3">
+<span class="px-sm py-xs bg-tertiary text-on-tertiary text-[10px] font-bold uppercase tracking-widest rounded-full">New</span>
+</div>
+</div>
+<div class="px-1 pt-1">
+<p class="font-label-md text-caption uppercase text-outline tracking-wider">AESTHETIQUE</p>
+<h3 class="font-body-md text-body-md text-on-surface truncate">Silk Satin Evening Gown</h3>
+<p class="font-h3 text-h3 mt-xs">$285.00</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col space-y-sm">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="lifestyle photography of luxury knitwear, close-up of texture and refined beige palette, soft morning window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvzpodlBBb1A9pSgQkNeN_1wH7tLTDYmL7JgtxEaWgUiGH6cLiXS_jRGmAT8xcpAiFnyOMHv7xcoU1XSiVqtWG_IU5jYiDH94KphnY0RT-KNTCaROJNUgTEY-4Yg2Z9NLhgihq-d2nXLPocWlvOAiyufmk-SVKF4hPAm98M-21bZ5BQkfV2kIJl8Q1U1lv6kx0c_BiZcQXnUigoqbsM1NRwTw4mzAlP-PIrZKT4m7bw01Lmxeo_jAxTPtC38eJWZKE4f_DYYFSPqsl"/>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/70 backdrop-blur-md rounded-full text-slate-900 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="px-1 pt-1">
+<p class="font-label-md text-caption uppercase text-outline tracking-wider">MODERNE</p>
+<h3 class="font-body-md text-body-md text-on-surface truncate">Cashmere Blend Overcoat</h3>
+<p class="font-h3 text-h3 mt-xs">$540.00</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col space-y-sm">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="high-end designer handbag on a white marble pedestal, dramatic shadows, professional studio lighting, luxury fashion accessory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1hEJQJnj_SOOwaqAZZbfeFSVYNGaBHzkGhlfeVCd1gWZI7jBPMg53RoyO5ivqcuYAHxsQmtsQSzYl8CLegmQ5ddN57b5kYt0hSnykfPt0Fq5UBvmesoRiRT0IlVMkhACXHk4NLk9pmepCHhySun1DKfHpDC4CIY-gneBHcq8fHcnufT26h_VKzJ8yCjNZj7l9hjZD7W52Fal2k8puL52RtcMto90XMgq_ebaf1SpM61YCOZcTi5VkewaloWBurOOCwxkxAHskUkkS"/>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/70 backdrop-blur-md rounded-full text-slate-900 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="px-1 pt-1">
+<p class="font-label-md text-caption uppercase text-outline tracking-wider">LUMIÈRE</p>
+<h3 class="font-body-md text-body-md text-on-surface truncate">Petite Leather Crossbody</h3>
+<p class="font-h3 text-h3 mt-xs">$1,120.00</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col space-y-sm">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="chic woman wearing oversized sunglasses and a linen shirt walking down a sunny mediterranean street, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHr-7yZTFv3NxLFf31FS65hZCZOjMkBeRnYOmjPudyRWdXYkVEToHtVZplrU4jeRbR4VUKJwvALdaP37SwQU4E7DGmj6vtg02BvmlLq0vGw00fcQGUDiJ93f-_m1Ux0OgqlQqj6hl6hKAvh3wKTPZh4UBMWNi6MyZVDXM3cp7lyB0_aheKXUAbMkQvRla-SnchFulnRmwu24pZcnMS5dYe3TK_RQVfUq3bPewSc6eBXfADYbZ6aARYjDRi5KiEENNeczM7XN05FgCI"/>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/70 backdrop-blur-md rounded-full text-slate-900 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3">
+<span class="px-sm py-xs bg-error text-on-error text-[10px] font-bold uppercase tracking-widest rounded-full">Sale</span>
+</div>
+</div>
+<div class="px-1 pt-1">
+<p class="font-label-md text-caption uppercase text-outline tracking-wider">SOLAIRE</p>
+<h3 class="font-body-md text-body-md text-on-surface truncate">Oversized Linen Shirt</h3>
+<div class="flex items-center gap-2 mt-xs">
+<p class="font-h3 text-h3">$115.00</p>
+<p class="font-caption text-outline line-through">$185.00</p>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group flex flex-col space-y-sm">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close-up of elegant minimalist jewelry worn by a model, soft focus, high contrast lighting, premium aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoqf4PbwbnJas0fRIcbjgBlmCiFLZs0QPtweQChC2lf8a3u0YloytUWKK2UwWRCY_1KjhiinuNJm0M78ypCH8p18qkFelI058pejZAuhlwGt1EuHAtfnEM3CD8_RaY_UDvYop54ptxYaqFLW5m1buJiUXLBNf-vXcMobOfZcXdhqTAdQdiDODKh9O6hvpDxrM2SEkMDLhGvTbzqo4jfAJsV94N2dSY_cV6LZeYQLKV3VPUmZYEU_TPOHBQ9nVBAHrWluM_jOJQXMmT"/>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/70 backdrop-blur-md rounded-full text-slate-900 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="px-1 pt-1">
+<p class="font-label-md text-caption uppercase text-outline tracking-wider">ORACLE</p>
+<h3 class="font-body-md text-body-md text-on-surface truncate">18k Gold Link Bracelet</h3>
+<p class="font-h3 text-h3 mt-xs">$980.00</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group flex flex-col space-y-sm">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="modern architectural shot of a woman in a structured blazer, minimalist urban setting, neutral tones, high-end fashion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNgVuEgp2M2qb4sCE6LI6HjJLZVDNKusEgl9H7D5P6TNDkVSyTSCMDzUKYpnrQKAz2V0yKlvh1qgmmnroTvcEjfN9zepXvLybC0Pi6B4y3iqAimznGGqANtV_jj8iBYza6PZ2vvDkI-XWRthZPxcoqUm-YDQcyNMXgIRuDdIa-TW3ka6YcEoy7KSDGgyQP2ecp_x6DiVu5McbniRBZ1Ldn-3bbN8KGe7frHhEyBvUmgN6ck_N70sWLuLQzYbiIM0Jj9ctcJlXL2Wyh"/>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/70 backdrop-blur-md rounded-full text-slate-900 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="px-1 pt-1">
+<p class="font-label-md text-caption uppercase text-outline tracking-wider">ESTRUCTURA</p>
+<h3 class="font-body-md text-body-md text-on-surface truncate">Double-Breasted Wool Blazer</h3>
+<p class="font-h3 text-h3 mt-xs">$620.00</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-white/70 dark:bg-slate-900/70 backdrop-blur-2xl rounded-t-[32px] border-t border-slate-100/50 dark:border-slate-800/50 shadow-[0_-10px_40px_rgba(0,0,0,0.05)]">
+<a class="text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 tap-highlight-none transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="home">home</span>
+</a>
+<a class="text-slate-900 dark:text-slate-50 scale-110 transition-transform tap-highlight-none transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="search">search</span>
+</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 tap-highlight-none transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="shopping_bag">shopping_bag</span>
+</a>
+<a class="text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-300 tap-highlight-none transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="person">person</span>
+</a>
+</nav>
+</body></html>
